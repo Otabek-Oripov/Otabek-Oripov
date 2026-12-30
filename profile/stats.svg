@@ -8,7 +8,7 @@
         role="img"
         aria-labelledby="descId"
       >
-        <title id="titleId">Otabek Developer&#39;s GitHub Stats, Rank: C</title>
+        <title id="titleId">Otabek Developer&#39;s GitHub Stats, Rank: C+</title>
         <desc id="descId">Total Stars Earned: 2, Total Commits  : 88, Total PRs: 0, Total Issues: 0, Contributed to (last year): 0</desc>
         <style>
           .header {
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 221.10244387832552;
+        stroke-dashoffset: 208.9108279624558;
       }
     }
   
